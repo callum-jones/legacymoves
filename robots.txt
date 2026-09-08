@@ -1,0 +1,7 @@
+# Pre-launch: the site is not ready to be indexed.
+# At go-live, replace the two lines below with:
+#   Allow: /
+# and add a Sitemap: line once the domain is known, e.g.
+#   Sitemap: https://example.com/sitemap.xml
+User-agent: *
+Disallow: /

@@ -1,11 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><!-- pre-launch: remove at go-live -->
+<meta name="theme-color" content="#2A9D9D">
 <title>About Sara | Legacy Moves®</title>
+<meta name="description" content="For more than 25 years, Sara Milne Rowe has coached the world's senior leaders at their most defining moments. Legacy Moves is the most personal work she does.">
+
+<!-- Open Graph / social share -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Legacy Moves®">
+<meta property="og:title" content="About Sara | Legacy Moves®">
+<meta property="og:description" content="For more than 25 years, Sara Milne Rowe has coached the world's senior leaders at their most defining moments. Legacy Moves is the most personal work she does.">
+<meta property="og:image" content="assets/images/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sara Milne Rowe — Legacy Moves®">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Sara | Legacy Moves®">
+<meta name="twitter:description" content="For more than 25 years, Sara Milne Rowe has coached the world's senior leaders at their most defining moments. Legacy Moves is the most personal work she does.">
+<meta name="twitter:image" content="assets/images/og-share.jpg">
+
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/style.css">
+<!-- TODO at launch: add "url", "logo" and "sameAs" (social profiles) once the domain is set -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Legacy Moves®",
+  "alternateName": "Legacy Moves",
+  "description": "A year of ignition for eight leaders, led by performance coach Sara Milne Rowe.",
+  "image": "assets/images/og-share.jpg",
+  "founder": {
+    "@type": "Person",
+    "name": "Sara Milne Rowe",
+    "jobTitle": "Performance Coach & Author"
+  }
+}
+</script>
+<!-- TODO at launch: add "url" and "sameAs" (LinkedIn, etc.) for Sara once the domain is set -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sara Milne Rowe",
+  "jobTitle": "Performance Coach & Author",
+  "description": "For more than 25 years, Sara Milne Rowe has coached the world's senior leaders at their most defining moments.",
+  "image": "assets/images/sara-portrait.jpg",
+  "knowsAbout": ["Executive coaching", "Leadership", "The SHED Method", "Performance under pressure"],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Coaching Impact"
+  }
+}
+</script>
 </head>
 <body>
   <!-- header:start -->
@@ -41,7 +92,7 @@
     <div class="wrap stack-md split-grid split-3-2 split-align-start">
       <div>
         <span class="eyebrow">Author · Performance Coach</span>
-        <h2 class="h-section">Sara Milne Rowe</h2>
+        <h1 class="h-section">Sara Milne Rowe</h1>
         <p class="bio-quote">Sara is the person leaders turn to when they need to cross <span class="text-teal-em">a frontier they cannot alone.</span></p>
         <p class="body-copy">Sara's work does not just change what you do. <strong class="text-strong">It changes who you are.</strong></p>
         <p class="body-copy body-copy-top">For more than 25 years, Sara has worked with the world's senior leaders at their most defining moments.</p>
@@ -52,17 +103,26 @@
         <div class="portrait-frame">
           <img src="assets/images/sara-portrait.jpg" alt="Sara Milne Rowe" class="portrait-img">
         </div>
-        <div class="quote-cycler credential-cycler">
-          <div class="quote-slide is-active"><p class="credential-item">Founder of Coaching Impact</p></div>
-          <div class="quote-slide"><p class="credential-item">Author · International Speaker · Executive Advisor</p></div>
-          <div class="quote-slide"><p class="credential-item">25+ years coaching Fortune 500 C-suite leaders across global organisations</p></div>
-          <div class="quote-slide"><p class="credential-item">SHED Method · Coaching Impact Method · Three Brains, Five Energies</p></div>
-          <div class="quote-slide"><p class="credential-item">Financial services, FMCG, legal, education, technology, media, publishing, public sector, travel and leisure, health and pharmaceuticals, professional services, private equity. High performers across all walks of life throughout the UK and the world</p></div>
-          <div class="quote-slide"><p class="credential-item">Host of the podcast Better Under Pressure</p></div>
-        </div>
       </div>
     </div>
 
+  </section>
+
+  <section class="section-plain" style="background: var(--color-bg-card);">
+    <div class="wrap">
+      <!-- <div class="heading-group">
+        <span class="eyebrow">Credentials</span>
+        <h2 class="h-subsection">Where <span class="text-teal">the work</span> has taken her</h2>
+      </div> -->
+      <div class="stack-sm masonry masonry-2">
+        <div class="card card-bare"><p class="credential-item">Founder of Coaching Impact</p></div>
+        <div class="card card-bare"><p class="credential-item">Author · International Speaker · Executive Advisor</p></div>
+        <div class="card card-bare"><p class="credential-item">25+ years coaching Fortune 500 C-suite leaders across global organisations</p></div>
+        <div class="card card-bare"><p class="credential-item">SHED Method · Coaching Impact Method · Three Brains, Five Energies</p></div>
+        <div class="card card-bare"><p class="credential-item">Financial services, FMCG, legal, education, technology, media, publishing, public sector, travel and leisure, health and pharmaceuticals, professional services, private equity. High performers across all walks of life throughout the UK and the world</p></div>
+        <div class="card card-bare"><p class="credential-item">Host of the podcast Better Under Pressure</p></div>
+      </div>
+    </div>
   </section>
 
   </main>
@@ -89,6 +149,5 @@
 
   <!-- footer:end -->
 
-<script src="js/quote-cycle.js"></script>
 </body>
 </html>
