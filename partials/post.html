@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+{{GENERATED}}
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><!-- pre-launch: remove at go-live -->
+<meta name="theme-color" content="#2A9D9D">
+<title>{{TITLE}} | Legacy Moves®</title>
+<meta name="description" content="{{DESCRIPTION}}">
+
+<!-- Open Graph / social share -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Legacy Moves®">
+<meta property="og:title" content="{{TITLE}} | Legacy Moves®">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{TITLE}} | Legacy Moves®">
+<meta name="twitter:description" content="{{DESCRIPTION}}">
+<meta name="twitter:image" content="{{OG_IMAGE}}">
+
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{TITLE_JSON}},
+  "description": {{DESCRIPTION_JSON}},
+  "datePublished": "{{DATE_ISO}}",
+  "publisher": { "@type": "Organization", "name": "Legacy Moves®" }
+}
+</script>
+</head>
+<body>
+  <!-- header:start -->
+  <!-- header:end -->
+  <script src="js/nav.js"></script>
+
+  <main>
+
+  <article data-screen-label="Blog post">
+    <header class="section-alt post-hero">
+      <div class="wrap stack-md split-grid split-1-1 split-align-center{{HERO_CLASS}}">
+        <div>
+          <a href="blog.html" class="tag-teal arrow-link arrow-back"><span class="arrow">←</span> All articles</a>
+          <h1 class="h-section post-title">{{TITLE}}</h1>
+          <span class="eyebrow post-date"><time datetime="{{DATE_ISO}}">{{DATE}}</time></span>
+        </div>
+{{IMAGE}}      </div>
+    </header>
+
+    <section class="section-plain">
+      <div class="wrap stack-md split-grid split-3-2 split-align-start">
+        <div class="post-body">
+{{BODY}}
+        </div>
+        <aside class="sticky-heading-outer">
+          <div class="sticky-heading">
+            <div class="post-cta">
+{{CTA}}
+{{SHARE}}
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </article>
+
+  </main>
+
+  <!-- footer:start -->
+  <!-- footer:end -->
+
+</body>
+</html>
