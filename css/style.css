@@ -746,7 +746,7 @@ footer.site-footer {
 /* ════════ Pull quotes (dark sections) ════════ */
 .pull-quote {
   font-family: 'Newsreader', serif;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
   font-style: italic;
   line-height: 1.5;
@@ -774,7 +774,7 @@ footer.site-footer {
 .hero-split { margin-top: 56px; }
 .hero-split .hero-quote-card,
 .hero-split .hero-lead { margin-top: 0; }
-.hero-quote-card .testimonial-quote { font-size: 18px; line-height: 1.5; }
+.hero-quote-card .testimonial-quote { font-size: 20px; line-height: 1.5; }
 
 .credential-item {
   font-family: 'Newsreader', serif;
@@ -969,7 +969,7 @@ footer.site-footer {
 }
 .portrait-quote p {
   font-family: 'Newsreader', serif; font-style: italic; font-weight: 500;
-  font-size: 19px; line-height: 1.5; color: var(--color-text); margin: 0 0 16px;
+  font-size: 20px; line-height: 1.5; color: var(--color-text); margin: 0 0 16px;
 }
 
 /* Credentials list */
@@ -1053,7 +1053,7 @@ a.arrow-back:hover .arrow { transform: translateX(-4px); }
 .post-body .lead-list { margin-top: 18px; }
 .post-quote { margin: 28px 0; padding-left: 20px; border-left: 2px solid var(--color-teal); }
 .post-quote p {
-  font-family: 'Newsreader', serif; font-style: italic; font-size: 21px;
+  font-family: 'Newsreader', serif; font-style: italic; font-size: 20px;
   line-height: 1.5; color: var(--color-text); margin: 0;
 }
 .post-cta {
