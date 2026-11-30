@@ -435,7 +435,6 @@ footer.site-footer {
   gap: 24px;
 }
 .quote-grid .card { height: 100%; }
-.quote-grid .card-heading { margin-top: auto; }
 @media (max-width: 768px) {
   .quote-grid { grid-template-columns: 1fr; }
 }
@@ -747,10 +746,10 @@ footer.site-footer {
 /* ════════ Pull quotes (dark sections) ════════ */
 .pull-quote {
   font-family: 'Newsreader', serif;
-  font-size: clamp(18px, 2vw, 28px);
+  font-size: 18px;
   font-weight: 400;
   font-style: italic;
-  line-height: 1.35;
+  line-height: 1.5;
   color: var(--color-white);
   max-width: 880px;
   margin: 0 auto;
@@ -759,7 +758,7 @@ footer.site-footer {
   text-wrap: balance;
 }
 .pull-quote-attribution {
-  margin: 28px 0 0;
+  margin: 16px 0 0;
   text-align: center;
   font-family: 'Sora', sans-serif;
   font-weight: 400;
@@ -775,7 +774,7 @@ footer.site-footer {
 .hero-split { margin-top: 56px; }
 .hero-split .hero-quote-card,
 .hero-split .hero-lead { margin-top: 0; }
-.hero-quote-card .testimonial-quote { font-size: clamp(18px, 2vw, 28px); line-height: 1.35; }
+.hero-quote-card .testimonial-quote { font-size: 18px; line-height: 1.5; }
 
 .credential-item {
   font-family: 'Newsreader', serif;
@@ -801,7 +800,7 @@ footer.site-footer {
 .split-quote-col { padding-top: 4px; }
 .split-quote-text { font-family: 'Newsreader', serif; font-style: italic; font-weight: 400; font-size: clamp(18px, 1.9vw, 24px); line-height: 1.7; color: var(--color-text-body); margin: 0 0 22px; }
 
-.testimonial-quote { font-family: 'Newsreader', serif; font-size: 20px; font-style: italic; font-weight: 400; color: var(--color-text); line-height: 1.65; margin: 0 0 20px; }
+.testimonial-quote { font-family: 'Newsreader', serif; font-size: 20px; font-style: italic; font-weight: 400; color: var(--color-text); line-height: 1.65; margin: 0 0 16px; }
 
 /* ════════ About Sara ════════ */
 .bio-quote { font-family: 'Newsreader', serif; font-style: italic; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.5; color: var(--color-text); margin: 6px 0 24px; }
@@ -811,7 +810,7 @@ footer.site-footer {
 
 /* ════════ Fellowship members ════════ */
 .fellowship-members { display: flex; flex-direction: column; gap: 36px; }
-.fellowship-quote { font-family: 'Newsreader', serif; font-size: clamp(19px, 1.8vw, 22px); font-weight: 400; font-style: italic; color: var(--color-text); line-height: 1.5; margin: 0 0 12px; }
+.fellowship-quote { font-family: 'Newsreader', serif; font-size: clamp(19px, 1.8vw, 22px); font-weight: 400; font-style: italic; color: var(--color-text); line-height: 1.5; margin: 0 0 16px; }
 
 /* ════════ Investment / pricing list (Start the Conversation) ════════ */
 .investment-intro { font-family: 'Newsreader', serif; font-size: 19px; font-weight: 400; line-height: 1.65; color: var(--color-text-body); margin: 0 0 32px; }
@@ -970,7 +969,7 @@ footer.site-footer {
 }
 .portrait-quote p {
   font-family: 'Newsreader', serif; font-style: italic; font-weight: 500;
-  font-size: 19px; line-height: 1.5; color: var(--color-text); margin: 0 0 12px;
+  font-size: 19px; line-height: 1.5; color: var(--color-text); margin: 0 0 16px;
 }
 
 /* Credentials list */
@@ -1082,7 +1081,7 @@ a.arrow-back:hover .arrow { transform: translateX(-4px); }
 .share-link:hover { background: #ECE9E2; color: var(--color-text); }
 
 /* Quote attribution + images inside post copy */
-.post-quote cite { display: block; margin-top: 10px; font-style: normal; }
+.post-quote cite { display: block; margin-top: 16px; font-style: normal; }
 .post-figure { margin: 32px 0; }
 .post-figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
 .post-figure figcaption {
