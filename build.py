@@ -64,6 +64,7 @@ POSTS = ROOT / "posts"
 # The live site address (no trailing slash). Used for share links, og:url,
 # canonical links and full image URLs, which social platforms require.
 SITE_URL = "https://legacymoves.com"
+SKIP_PAGES = {"404.html"}
 DEFAULT_QUOTE = "Intimate by design. One small, hand-picked group, one year together."
 
 HEADER_RE = re.compile(r"<!-- header:start -->.*?<!-- header:end -->", re.DOTALL)
@@ -132,7 +133,8 @@ def inject_partials():
     header_template = (PARTIALS / "header.html").read_text()
     footer_template = (PARTIALS / "footer.html").read_text()
 
-    pages = sorted(p for p in ROOT.glob("*.html"))
+    # 404.html is a standalone page with no site header/footer.
+    pages = sorted(p for p in ROOT.glob("*.html") if p.name not in SKIP_PAGES)
     if not pages:
         print("No HTML pages found.", file=sys.stderr)
         sys.exit(1)
