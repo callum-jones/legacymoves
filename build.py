@@ -12,6 +12,10 @@ Each page must contain these marker comments (already in place):
 A page can override the footer quote by putting the text in the
 footer:start marker, e.g.:
     <!-- footer:start quote="Custom quote for this page." -->
+
+A page can drop the footer's quote + CTA band (e.g. the CTA page itself)
+by adding `notop` to the footer:start marker:
+    <!-- footer:start notop -->
 """
 import re
 import sys
@@ -19,12 +23,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 PARTIALS = ROOT / "partials"
-DEFAULT_QUOTE = "Intimate by design. Eight leaders, one year together."
+DEFAULT_QUOTE = "Intimate by design. One small, hand-picked group, one year together."
 
 HEADER_RE = re.compile(r"<!-- header:start -->.*?<!-- header:end -->", re.DOTALL)
 FOOTER_RE = re.compile(
-    r'<!-- footer:start(?:\s+quote="(?P<quote>[^"]*)")?\s*-->.*?<!-- footer:end -->',
+    r'<!-- footer:start(?:\s+quote="(?P<quote>[^"]*)")?(?P<notop>\s+notop)?\s*-->.*?<!-- footer:end -->',
     re.DOTALL,
+)
+FOOTER_TOP_RE = re.compile(
+    r"\s*<!-- footer-top:start -->.*?<!-- footer-top:end -->", re.DOTALL
 )
 
 
@@ -62,12 +69,13 @@ def main():
 
         def footer_sub(m):
             quote = m.group("quote") or DEFAULT_QUOTE
-            marker = (
-                f'<!-- footer:start quote="{quote}" -->'
-                if m.group("quote")
-                else "<!-- footer:start -->"
-            )
+            attrs = f' quote="{quote}"' if m.group("quote") else ""
+            if m.group("notop"):
+                attrs += " notop"
+            marker = f"<!-- footer:start{attrs} -->"
             footer_html = footer_template.replace("{{QUOTE}}", quote)
+            if m.group("notop"):
+                footer_html = FOOTER_TOP_RE.sub("", footer_html)
             return f"{marker}\n{footer_html}\n  <!-- footer:end -->"
 
         text, n_footer = FOOTER_RE.subn(footer_sub, text)
