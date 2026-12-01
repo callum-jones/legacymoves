@@ -46,7 +46,7 @@ a { color: inherit; }
 
 /* ════════ Wrap — centered content container ════════ */
 .wrap {
-  max-width: 1280px;
+  max-width: 1400px;
   margin: 0 auto;
   padding: clamp(56px, 6vw, 84px) 48px;
 }
@@ -67,9 +67,9 @@ a { color: inherit; }
   .card-body,
   .breakdown-desc,
   .quote-text,
-  .credential-item { font-size: 16px !important; }
-  .hero-lead { font-size: 18px !important; }
-  .card-heading { font-size: 18px !important; }
+  .credential-item { font-size: 18px !important; }
+  .hero-lead { font-size: 20px !important; }
+  .card-heading { font-size: 20px !important; }
 
   .card { padding: 16px !important; }
   .info-cards,
@@ -127,7 +127,7 @@ nav.site-nav {
   position: relative;
   cursor: pointer; text-decoration: none;
   font-family: 'Sora', sans-serif; font-weight: 500; text-transform: uppercase;
-  letter-spacing: 1px; font-size: clamp(9px, 1vw, 11px);
+  letter-spacing: 1px; font-size: clamp(11px, 1vw, 13px);
   white-space: nowrap; flex-shrink: 0;
   color: var(--color-text-secondary);
 }
@@ -137,7 +137,7 @@ nav.site-nav {
   display: inline-block;
   cursor: pointer; text-decoration: none;
   font-family: 'Sora', sans-serif; font-weight: 500; text-transform: uppercase;
-  letter-spacing: 1px; font-size: clamp(9px, 1vw, 11px);
+  letter-spacing: 1px; font-size: clamp(11px, 1vw, 13px);
   white-space: nowrap; flex-shrink: 0;
   color: var(--color-white); background: var(--color-teal); border: 1px solid var(--color-teal);
   border-radius: 6px; padding: 11px; line-height: 1;
@@ -195,7 +195,7 @@ a.cta-link:active { transform: scale(0.97); }
   transition: opacity .3s ease;
 }
 .site-header.nav-collapsed .nav-link {
-  font-size: 20px;
+  font-size: 22px;
   letter-spacing: 1.5px;
   color: rgba(var(--white-rgb), .65);
 }
@@ -236,7 +236,7 @@ a.cta-link:active { transform: scale(0.97); }
     transition: opacity .3s ease;
   }
   .nav-link {
-    font-size: 20px;
+    font-size: 22px;
     letter-spacing: 1.5px;
     color: rgba(var(--white-rgb), .65);
   }
@@ -253,7 +253,7 @@ a.cta-link:active { transform: scale(0.97); }
 footer.site-footer {
   background: var(--color-brown);
 }
-.footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 48px; text-align: center; }
+.footer-inner { max-width: 1400px; margin: 0 auto; padding: 0 48px; text-align: center; }
 .footer-top { padding: clamp(56px, 6vw, 84px) 0; }
 .footer-divider { border-top: 1px solid rgba(var(--white-rgb), .15); }
 .footer-bottom { padding: 30px 0 38px; }
@@ -269,8 +269,8 @@ footer.site-footer {
 .footer-bottom .footer-copyright { margin-top: 0; }
 .footer-quote {
   font-family: 'Newsreader', serif; font-style: italic; font-weight: 400;
-  font-size: clamp(18px, 2.2vw, 28px); line-height: 1.5; color: var(--color-white);
-  max-width: 640px; margin: 0 auto 28px;
+  font-size: 22px; line-height: 1.5; color: var(--color-white);
+  max-width: 680px; margin: 0 auto 28px;
 }
 .footer-cta { display: block; width: fit-content; margin: 0 auto; }
 .footer-logo {
@@ -278,7 +278,7 @@ footer.site-footer {
 }
 .footer-logo .wordmark {
   font-family: 'Oswald', sans-serif; font-weight: 600; text-transform: uppercase;
-  font-size: 22px; letter-spacing: 0.2px; color: var(--color-white);
+  font-size: 24px; letter-spacing: 0.2px; color: var(--color-white);
 }
 .footer-logo .wordmark-script {
   font-family: 'Newsreader', serif; font-style: italic; font-weight: 500;
@@ -286,11 +286,11 @@ footer.site-footer {
 }
 .footer-logo .wordmark-r { font-size: 13px; color: var(--color-white); }
 .footer-tagline {
-  font-family: 'Sora', sans-serif; font-weight: 400; font-size: 11px;
+  font-family: 'Sora', sans-serif; font-weight: 400; font-size: 13px;
   letter-spacing: 1px; text-transform: uppercase; color: var(--color-teal-light); margin-top: 10px;
 }
 .footer-copyright {
-  font-family: 'Sora', sans-serif; font-weight: 400; font-size: 10px;
+  font-family: 'Sora', sans-serif; font-weight: 400; font-size: 12px;
   letter-spacing: .5px; color: rgba(var(--white-rgb), .45); margin-top: 22px;
 }
 
@@ -306,7 +306,7 @@ footer.site-footer {
 
 /* ════════ Homepage hero ════════ */
 .hero-tagline {
-  font-family: 'Sora', sans-serif; font-weight: 400; font-size: 11px;
+  font-family: 'Sora', sans-serif; font-weight: 400; font-size: 13px;
   letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted);
   margin-bottom: 20px;
 }
@@ -338,7 +338,7 @@ footer.site-footer {
 .eyebrow {
   display: block;
   font-family: 'Sora', sans-serif;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 400;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -351,7 +351,7 @@ footer.site-footer {
 /* ════════ Small uppercase teal tags (CTAs, attributions, speaker labels) ════════ */
 .tag-teal {
   font-family: 'Sora', sans-serif;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -362,7 +362,7 @@ footer.site-footer {
 /* ════════ Card label (eyebrow-style tag inside a card) ════════ */
 .card-label {
   font-family: 'Sora', sans-serif;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 500;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -387,7 +387,7 @@ footer.site-footer {
 /* ════════ Numbered step markers ════════ */
 .step-number {
   font-family: 'Sora', sans-serif;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 500;
   color: var(--color-teal);
   padding-top: 2px;
@@ -461,7 +461,7 @@ footer.site-footer {
   font-family: 'Oswald', sans-serif;
   font-weight: 500;
   text-transform: none;
-  font-size: clamp(17px, 1.6vw, 22px);
+  font-size: clamp(19px, 1.6vw, 24px);
   line-height: 1.15;
   margin: 0 0 20px;
   color: var(--color-text);
@@ -474,7 +474,7 @@ footer.site-footer {
 .card-heading-flush { margin-bottom: 0; }
 .quote-text {
   font-family: 'Newsreader', serif;
-  font-size: 18px;
+  font-size: 20px;
   font-style: italic;
   font-weight: 400;
   color: var(--color-text-quote);
@@ -521,7 +521,7 @@ footer.site-footer {
   background: var(--color-placeholder-bg);
   color: rgba(var(--white-rgb), .55);
   font-family: 'Sora', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: .3px;
   padding: 24px;
   line-height: 1.5;
@@ -532,7 +532,7 @@ footer.site-footer {
 /* ════════ Headings ════════ */
 .hero-lead {
   font-family: 'Newsreader', serif;
-  font-size: clamp(19px, 1.8vw, 23px);
+  font-size: clamp(21px, 1.8vw, 23px);
   font-weight: 400;
   color: var(--color-text-body);
   margin: 24px auto 0;
@@ -540,7 +540,7 @@ footer.site-footer {
 }
 .card-body {
   font-family: 'Newsreader', serif;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
   color: var(--color-text-body);
   line-height: 1.5;
@@ -579,7 +579,7 @@ footer.site-footer {
 .section-lede {
   margin: 24px 0 0;
   font-family: 'Newsreader', serif;
-  font-size: clamp(19px, 1.8vw, 23px);
+  font-size: clamp(21px, 1.8vw, 23px);
   font-style: italic;
   font-weight: 400;
   color: var(--color-text-muted);
@@ -589,7 +589,7 @@ footer.site-footer {
 /* ════════ Body copy ════════ */
 .body-copy {
   font-family: 'Newsreader', serif;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
   color: var(--color-text-body);
   line-height: 1.7;
@@ -621,7 +621,7 @@ footer.site-footer {
 .breakdown-row { grid-template-columns: 80px 1fr; }
 .breakdown-marker {
   font-family: 'Sora', sans-serif;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--color-text-faint);
   padding-top: 2px;
@@ -631,28 +631,30 @@ footer.site-footer {
   font-family: 'Oswald', sans-serif;
   font-weight: 500;
   text-transform: none;
-  font-size: 16px;
+  font-size: 18px;
   color: var(--color-text);
   margin-bottom: 4px;
   line-height: 1.2;
 }
 .breakdown-desc {
   font-family: 'Newsreader', serif;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
   color: var(--color-text);
   line-height: 1.3;
   margin: 0;
 }
-.breakdown-row.is-highlight .breakdown-marker { font-size: 13px; font-weight: 500; color: var(--color-teal); }
-.breakdown-row.is-highlight .breakdown-title { font-size: 18px; }
+.breakdown-row.is-highlight .breakdown-marker { font-size: 15px; font-weight: 500; color: var(--color-teal); }
+.breakdown-row.is-highlight .breakdown-title { font-size: 20px; }
 .breakdown-row.is-highlight .breakdown-desc { color: var(--color-text-body); }
 
-.stirs-row .step-number { font-size: clamp(17px, 1.6vw, 22px); }
+.stirs-row .step-number { font-size: clamp(19px, 1.6vw, 24px); }
 
 /* ════════ Card list (single column, capped width) ════════ */
 .card-list { display: flex; flex-direction: column; }
 .sticky-heading-outer { align-self: stretch; }
+/* Quote card beside the text (home, Fellowship): sit at the bottom of the column */
+div.sticky-heading-outer:has(.hero-quote-card) { display: flex; flex-direction: column; justify-content: flex-end; }
 .sticky-heading { position: sticky; top: 148px; }
 .list-item {
   display: flex;
@@ -718,7 +720,7 @@ footer.site-footer {
   border: none;
   padding: 4px;
   color: var(--color-teal);
-  font-size: 22px;
+  font-size: 24px;
   line-height: 1;
   display: flex;
   align-items: center;
@@ -746,7 +748,7 @@ footer.site-footer {
 /* ════════ Pull quotes (dark sections) ════════ */
 .pull-quote {
   font-family: 'Newsreader', serif;
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 400;
   font-style: italic;
   line-height: 1.5;
@@ -762,7 +764,7 @@ footer.site-footer {
   text-align: center;
   font-family: 'Sora', sans-serif;
   font-weight: 400;
-  font-size: 11px;
+  font-size: 13px;
   color: var(--color-teal-light);
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -774,11 +776,11 @@ footer.site-footer {
 .hero-split { margin-top: 56px; }
 .hero-split .hero-quote-card,
 .hero-split .hero-lead { margin-top: 0; }
-.hero-quote-card .testimonial-quote { font-size: 20px; line-height: 1.5; }
+.hero-quote-card .testimonial-quote { font-size: 22px; line-height: 1.5; }
 
 .credential-item {
   font-family: 'Newsreader', serif;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
   color: var(--color-text-body);
   line-height: 1.5;
@@ -796,26 +798,26 @@ footer.site-footer {
 /* ════════ Testimonials (From the Room) ════════ */
 .divider-grid { display: grid; grid-template-columns: 1fr 1px 1fr; position: relative; }
 .divider-grid-hero { max-width: 1180px; margin: 0 auto; gap: clamp(40px, 5vw, 80px); align-items: stretch; }
-.split-lead { font-family: 'Sora', sans-serif; font-size: clamp(20px, 2vw, 27px); font-weight: 400; line-height: 1.4; color: var(--color-text); margin: 0; }
+.split-lead { font-family: 'Sora', sans-serif; font-size: clamp(22px, 2vw, 27px); font-weight: 400; line-height: 1.4; color: var(--color-text); margin: 0; }
 .split-quote-col { padding-top: 4px; }
-.split-quote-text { font-family: 'Newsreader', serif; font-style: italic; font-weight: 400; font-size: clamp(18px, 1.9vw, 24px); line-height: 1.7; color: var(--color-text-body); margin: 0 0 22px; }
+.split-quote-text { font-family: 'Newsreader', serif; font-style: italic; font-weight: 400; font-size: clamp(20px, 1.9vw, 24px); line-height: 1.7; color: var(--color-text-body); margin: 0 0 22px; }
 
-.testimonial-quote { font-family: 'Newsreader', serif; font-size: 20px; font-style: italic; font-weight: 400; color: var(--color-text); line-height: 1.65; margin: 0 0 16px; }
+.testimonial-quote { font-family: 'Newsreader', serif; font-size: 22px; font-style: italic; font-weight: 400; color: var(--color-text); line-height: 1.65; margin: 0 0 16px; }
 
 /* ════════ About Sara ════════ */
-.bio-quote { font-family: 'Newsreader', serif; font-style: italic; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.5; color: var(--color-text); margin: 6px 0 24px; }
-.bio-statement { font-family: 'Sora', sans-serif; font-weight: 500; font-size: 14px; line-height: 1.6; color: var(--color-text); margin: 0 0 18px; }
+.bio-quote { font-family: 'Newsreader', serif; font-style: italic; font-size: clamp(22px, 2.2vw, 26px); line-height: 1.5; color: var(--color-text); margin: 6px 0 24px; }
+.bio-statement { font-family: 'Sora', sans-serif; font-weight: 500; font-size: 16px; line-height: 1.6; color: var(--color-text); margin: 0 0 18px; }
 .portrait-frame { width: 100%; aspect-ratio: 4/5; overflow: hidden; border: 1px solid var(--color-border); margin-bottom: 14px; }
 .portrait-img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
 
 /* ════════ Fellowship members ════════ */
 .fellowship-members { display: flex; flex-direction: column; gap: 36px; }
-.fellowship-quote { font-family: 'Newsreader', serif; font-size: clamp(19px, 1.8vw, 22px); font-weight: 400; font-style: italic; color: var(--color-text); line-height: 1.5; margin: 0 0 16px; }
+.fellowship-quote { font-family: 'Newsreader', serif; font-size: clamp(21px, 1.8vw, 24px); font-weight: 400; font-style: italic; color: var(--color-text); line-height: 1.5; margin: 0 0 16px; }
 
 /* ════════ Investment / pricing list (Start the Conversation) ════════ */
-.investment-intro { font-family: 'Newsreader', serif; font-size: 19px; font-weight: 400; line-height: 1.65; color: var(--color-text-body); margin: 0 0 32px; }
+.investment-intro { font-family: 'Newsreader', serif; font-size: 21px; font-weight: 400; line-height: 1.65; color: var(--color-text-body); margin: 0 0 32px; }
 .price-total { font-family: 'Oswald', sans-serif; font-weight: 500; text-transform: none; font-size: clamp(32px, 4vw, 48px); color: var(--color-teal-light); line-height: 1; margin: 32px 0 0; }
-.price-note { font-family: 'Sora', sans-serif; font-size: 12px; font-weight: 400; color: rgba(var(--white-rgb), .6); margin: 14px 0 0; }
+.price-note { font-family: 'Sora', sans-serif; font-size: 14px; font-weight: 400; color: rgba(var(--white-rgb), .6); margin: 14px 0 0; }
 
 .text-white { color: var(--color-white); }
 .cta-box {
@@ -830,7 +832,7 @@ footer.site-footer {
 .cta-inner { max-width: 700px; margin: 0 auto; }
 .cta-copy {
   font-family: 'Newsreader', serif;
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 400;
   line-height: 1.7;
   color: rgba(var(--white-rgb), .75);
@@ -839,7 +841,7 @@ footer.site-footer {
 .cta-email {
   display: inline-block;
   font-family: 'Sora', sans-serif;
-  font-size: clamp(16px, 1.8vw, 20px);
+  font-size: clamp(18px, 1.8vw, 22px);
   font-weight: 400;
   color: var(--color-teal-light);
   text-decoration: underline;
@@ -851,13 +853,13 @@ footer.site-footer {
 /* Email rendered as a button (Start the Conversation) */
 .cta-email-btn {
   margin-top: 32px;
-  font-size: clamp(13px, 1.4vw, 15px);
+  font-size: clamp(15px, 1.4vw, 17px);
   padding: 13px 20px;
 }
 
 /* ════════ Invitation / contact (Start the Conversation) ════════ */
 .invitation-wrap { max-width: 760px; margin: 0 auto; text-align: center; }
-.invitation-text { font-family: 'Newsreader', serif; font-style: italic; font-size: clamp(20px, 2.4vw, 27px); line-height: 1.4; color: var(--color-text); margin: 0 0 6px; }
+.invitation-text { font-family: 'Newsreader', serif; font-style: italic; font-size: clamp(22px, 2.4vw, 27px); line-height: 1.4; color: var(--color-text); margin: 0 0 6px; }
 .invitation-text:last-child { margin-bottom: 0; }
 
 /* ════════ Dark CTA (Start the Conversation) ════════ */
@@ -869,7 +871,7 @@ footer.site-footer {
 /* Footer credit line */
 .footer-meta { text-align: right; }
 .footer-credit {
-  font-family: 'Sora', sans-serif; font-weight: 400; font-size: 10px;
+  font-family: 'Sora', sans-serif; font-weight: 400; font-size: 12px;
   letter-spacing: .5px; text-transform: uppercase; color: rgba(var(--white-rgb), .7);
   margin-bottom: 6px;
 }
@@ -889,13 +891,13 @@ footer.site-footer {
 /* Bold-lead bullet list (Ignite / Deepen / Commit / Become) */
 .lead-list { list-style: none; padding: 0; margin: 24px 0 0; }
 .lead-list li {
-  font-family: 'Newsreader', serif; font-size: 18px; line-height: 1.6;
+  font-family: 'Newsreader', serif; font-size: 20px; line-height: 1.6;
   color: var(--color-text-body); padding-left: 20px; position: relative;
 }
 .lead-list li + li { margin-top: 10px; }
 .lead-list li::before { content: "•"; position: absolute; left: 0; color: var(--color-teal); }
 .lead-list strong { color: var(--color-text); font-weight: 600; }
-@media (max-width: 640px) { .lead-list li { font-size: 16px; } }
+@media (max-width: 640px) { .lead-list li { font-size: 18px; } }
 
 /* Who it's for: persona cards (no heading, closing question in italics) */
 .persona-cards .card { border: none; }
@@ -904,10 +906,10 @@ footer.site-footer {
 
 /* "The people who come … can't not come." */
 .closing-line {
-  font-family: 'Newsreader', serif; font-size: 18px; font-weight: 600;
+  font-family: 'Newsreader', serif; font-size: 20px; font-weight: 600;
   line-height: 1.5; color: var(--color-text); margin: 28px 0 0;
 }
-@media (max-width: 640px) { .closing-line { font-size: 16px; } }
+@media (max-width: 640px) { .closing-line { font-size: 18px; } }
 
 /* Numbered phase list (The Year) */
 .phase-num { color: var(--color-teal); margin-right: 8px; }
@@ -936,21 +938,21 @@ footer.site-footer {
 }
 .choose-grid li {
   display: flex; gap: 14px; align-items: baseline;
-  font-family: 'Newsreader', serif; font-size: 18px; line-height: 1.5;
+  font-family: 'Newsreader', serif; font-size: 20px; line-height: 1.5;
   color: var(--color-text-body);
 }
 .choose-letter {
-  font-family: 'Sora', sans-serif; font-size: 13px; font-weight: 600;
+  font-family: 'Sora', sans-serif; font-size: 15px; font-weight: 600;
   color: var(--color-teal); flex-shrink: 0; width: 10px;
 }
 @media (max-width: 768px) {
   .spark-steps { grid-template-columns: 1fr; gap: 28px; }
   .choose-grid { grid-template-columns: 1fr; grid-auto-flow: row; }
   .choose-card { padding: 20px; }
-  .choose-grid li { font-size: 16px; }
+  .choose-grid li { font-size: 18px; }
 }
 .spark-note {
-  font-family: 'Sora', sans-serif; font-size: 12px; color: var(--color-text-muted);
+  font-family: 'Sora', sans-serif; font-size: 14px; color: var(--color-text-muted);
   margin: 24px 0 0;
 }
 
@@ -969,7 +971,7 @@ footer.site-footer {
 }
 .portrait-quote p {
   font-family: 'Newsreader', serif; font-style: italic; font-weight: 500;
-  font-size: 20px; line-height: 1.5; color: var(--color-text); margin: 0 0 16px;
+  font-size: 22px; line-height: 1.5; color: var(--color-text); margin: 0 0 16px;
 }
 
 /* Credentials list */
@@ -1053,7 +1055,7 @@ a.arrow-back:hover .arrow { transform: translateX(-4px); }
 .post-body .lead-list { margin-top: 18px; }
 .post-quote { margin: 28px 0; padding-left: 20px; border-left: 2px solid var(--color-teal); }
 .post-quote p {
-  font-family: 'Newsreader', serif; font-style: italic; font-size: 20px;
+  font-family: 'Newsreader', serif; font-style: italic; font-size: 22px;
   line-height: 1.5; color: var(--color-text); margin: 0;
 }
 .post-cta {
@@ -1062,7 +1064,7 @@ a.arrow-back:hover .arrow { transform: translateX(-4px); }
 }
 @media (max-width: 640px) {
   .post-cta { padding: 20px; }
-  .post-quote p { font-size: 18px; }
+  .post-quote p { font-size: 20px; }
 }
 .post-image { aspect-ratio: 6 / 4; overflow: hidden; border-radius: 6px; background: var(--color-bg-card); }
 .post-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -1085,6 +1087,30 @@ a.arrow-back:hover .arrow { transform: translateX(-4px); }
 .post-figure { margin: 32px 0; }
 .post-figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
 .post-figure figcaption {
-  font-family: 'Sora', sans-serif; font-size: 12px; line-height: 1.5;
+  font-family: 'Sora', sans-serif; font-size: 14px; line-height: 1.5;
   color: var(--color-text-muted); margin-top: 10px;
 }
+
+
+/* ════════ Quotes — 24px on desktop ════════ */
+@media (min-width: 901px) {
+  .quote-text,
+  .pull-quote,
+  .post-quote p,
+  .portrait-quote p,
+  .testimonial-quote,
+  .hero-quote-card .testimonial-quote,
+  .split-quote-text,
+  .bio-quote,
+  .fellowship-quote,
+  .footer-quote { font-size: 24px; }
+}
+
+
+.card-name { margin-bottom: 4px; }
+
+/* Quote cards: quote at the top, name / role pinned to the bottom */
+.card:has(.testimonial-quote) { display: flex; flex-direction: column; }
+.card:has(.testimonial-quote) .card-name { margin-top: auto; }
+.card:has(.testimonial-quote) .testimonial-quote { margin-bottom: 24px; }
+.card-label.card-name { color: var(--color-text); }
